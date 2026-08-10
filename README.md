@@ -4,6 +4,8 @@
 
 Every terminal output in this document was captured on a real machine (Apple Silicon, Darwin 25.5.0). Nothing here is from memory.
 
+**New to the term "userland"?** Read the companion note first: **[What is userland?](userland.md)** — the kernel/userland split is the single idea that makes everything below click.
+
 ---
 
 ## 1. Why they feel the same: one family, one contract
